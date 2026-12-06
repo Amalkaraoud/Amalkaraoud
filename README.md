@@ -28,3 +28,5 @@ I’m pursuing a master’s in systems, networks and cloud computing at the Facu
 ## Academic Engineering Labs
 
 - The [course index](https://github.com/Amalkaraoud/Architecture-Microservices#navigation-du-tp1-au-tp7) links the seven assignments, implementation notes and local validation evidence from the Microservices Architecture module.
+
+[Project README template](PROJECT-README-TEMPLATE.md)
