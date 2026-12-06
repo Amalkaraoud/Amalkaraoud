@@ -1,6 +1,6 @@
 # Amal Karaoud
 
-I’m pursuing a master’s in systems, networks and cloud computing at the Faculty of Sciences of Sfax. My portfolio focuses on defensive security, especially explainable threat intelligence and evidence integrity on constrained devices.
+I’m working toward a SOC analyst role while pursuing a master’s in systems, networks and cloud computing at the Faculty of Sciences of Sfax. My portfolio starts with threat intelligence and indicator prioritization. I’m building skills in alert triage, detection and security monitoring.
 
 ## Cyber Threat Intelligence
 
