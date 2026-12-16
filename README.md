@@ -1,32 +1,51 @@
 # Amal Karaoud
 
-I’m working toward a SOC analyst role while pursuing a master’s in systems, networks and cloud computing at the Faculty of Sciences of Sfax. My portfolio starts with threat intelligence and indicator prioritization. I’m building skills in alert triage, detection and security monitoring.
+**Cybersecurity: security operations, threat intelligence and detection engineering.**
+Master's student in systems, networks and cloud computing at the Faculty of Sciences of Sfax, Tunisia.
+Bachelor's degree in computer systems engineering (networks and systems), with highest honours.
 
-## Cyber Threat Intelligence
+I am looking for SOC analyst, CTI analyst and detection engineering opportunities, and building
+toward network, system and cloud security engineering.
 
-- [ONYX CTI](https://github.com/Amalkaraoud/CTI-Platform-) prioritizes indicators using time decay, source corroboration and an explainable confidence breakdown. Start with the Signal Lab, then see the architecture and validation notes.
+## Featured work
 
-## Detection Engineering & Security Automation
+### [ONYX CTI](https://github.com/Amalkaraoud/CTI-Platform-): why should an analyst trust this indicator?
 
-- [ONYX CTI](https://github.com/Amalkaraoud/CTI-Platform-) provides examples of indicator analysis and export. Detection lifecycle engineering and operational validation are areas I’m exploring.
+Final-year project at I. R. S. Technology, co-developed with Mahdi Ghozzi and reworked since.
+It scores indicators from source corroboration and time decay, shows each factor of the score,
+suggests ATT&CK techniques from report text with SciBERT (integrated and evaluated, not trained by us),
+and exports STIX 2.1, TAXII, Sigma and YARA.
+[How the score works](https://github.com/Amalkaraoud/CTI-Platform-#readme) ·
+[SciBERT: measures and limits](https://github.com/Amalkaraoud/CTI-Platform-/blob/main/docs/scibert.md)
 
-## Embedded & IoT Security
+### [RuleGate](https://github.com/Amalkaraoud/Rulegate): does this rule change stop detecting an attack?
 
-- [CAIRN](https://github.com/Amalkaraoud/Cairn-repo) explores tamper-evident sensor logs on a simulated ESP32, with an offline verifier and external log anchors.
-- [TACET](https://github.com/Amalkaraoud/tacet) explores duress-aware authorization through a simulated MicroPython terminal and a host-side test suite.
-- [SentinelRack](https://github.com/Amalkaraoud/SentinelRack) combines sensor monitoring, local alerts and email notification in an ESP32 simulation. Its decision logic has host-side tests.
+A personal research prototype: a pull-request gate for Sigma rules. It replays pinned attack
+recordings and benign events against the old and new rule, and answers PASS, FAIL, ERROR or
+INCONCLUSIVE. Current scope: LSASS process access in Windows Sysmon (T1003.001), public data only.
+[Architecture](https://github.com/Amalkaraoud/Rulegate/blob/main/docs/ARCHITECTURE.md)
 
-## Systems, Networks & Cloud Engineering
+### [Snowflake credential-theft lab](https://github.com/Amalkaraoud/snowflake-securite-reseaux): detecting and preventing the 2024 campaign
 
-- [Spring Cloud configuration lab](https://github.com/Amalkaraoud/TP5-MS) documents Git-backed configuration, service profiles and runtime refresh in a local environment. Systems, networks and cloud computing are the focus of my graduate coursework.
+Network security course project with Mahdi Ghozzi. Detection logic over login and query logs,
+access controls (MFA, network policy) and an [interactive replay](https://amalkaraoud.github.io/snowflake-securite-reseaux/).
+All data is synthetic: it does not measure detection on a real account. (Report in French.)
 
-## Distributed Systems & Microservices
+## Skills, with where to check them
 
-- [Microservices Architecture](https://github.com/Amalkaraoud/Architecture-Microservices) follows one application from dependency injection and REST to service discovery, centralized configuration, gRPC and MCP.
-- [Spring AI and MCP lab](https://github.com/Amalkaraoud/TP7-MS-VGroq) adds an assistant to the calculator and documents tool invocation and safeguards around repeated writes.
+| Area | Tools and methods | Evidence |
+|---|---|---|
+| Detection | Sigma, pySigma, YARA rule generation, ATT&CK mapping | RuleGate, ONYX |
+| Threat intelligence | OSINT pipelines, indicator scoring, STIX 2.1, TAXII | ONYX |
+| Engineering | Python, FastAPI, SQL, Docker, GitHub Actions | ONYX, RuleGate |
+| Cloud data security | Log analysis, MFA and network policies (lab) | Snowflake lab |
 
-## Academic Engineering Labs
+Also used in coursework and labs: Linux, TCP/IP, Active Directory, pfSense, Wireshark, Bash.
 
-- The [course index](https://github.com/Amalkaraoud/Architecture-Microservices#navigation-du-tp1-au-tp7) links the seven assignments, implementation notes and local validation evidence from the Microservices Architecture module.
+## Other work
 
-[Project README template](PROJECT-README-TEMPLATE.md)
+- **Embedded security, in simulation (ESP32):** [CAIRN](https://github.com/Amalkaraoud/Cairn-repo), tamper-evident sensor logs ·
+  [TACET](https://github.com/Amalkaraoud/tacet), duress-aware authorization ·
+  [SentinelRack](https://github.com/Amalkaraoud/SentinelRack), server-rack monitoring.
+- **Coursework:** [Microservices architecture](https://github.com/Amalkaraoud/Architecture-Microservices), seven labs from
+  dependency injection to service discovery, gRPC and MCP.
