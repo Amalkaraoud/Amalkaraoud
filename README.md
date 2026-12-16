@@ -39,6 +39,7 @@ All data is synthetic: it does not measure detection on a real account. (Report 
 | Detection | Sigma, pySigma, YARA rule generation, ATT&CK mapping | RuleGate, ONYX |
 | Threat intelligence | OSINT pipelines, indicator scoring, STIX 2.1, TAXII | ONYX |
 | Engineering | Python, FastAPI, SQL, Docker, GitHub Actions | ONYX, RuleGate |
+| Services and containers | Docker Compose with non-root API, Spring Cloud, gRPC | ONYX, Microservices labs |
 | Cloud data security | Log analysis, MFA and network policies (lab) | Snowflake lab |
 
 Also used in coursework and labs: Linux, TCP/IP, Active Directory, pfSense, Wireshark, Bash.
