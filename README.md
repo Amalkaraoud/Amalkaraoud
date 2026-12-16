@@ -1,5 +1,7 @@
 # Amal Karaoud
 
+<img src="assets/logo-fss.png" alt="Logo de la Faculté des Sciences de Sfax" width="88" align="right">
+
 Master's student in systems, networks and cloud computing at the Faculty of Sciences of Sfax, Tunisia.
 Bachelor's degree in computer systems engineering (networks and systems), with highest honours.
 
