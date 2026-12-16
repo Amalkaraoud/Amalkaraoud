@@ -9,15 +9,15 @@ toward network, system and cloud security engineering.
 
 ## Featured work
 
-### [ONYX CTI](https://github.com/Amalkaraoud/CTI-Platform-): why should an analyst trust this indicator?
+### [ONYX CTI](https://github.com/Amalkaraoud/onyx-cti): why should an analyst trust this indicator?
 
 Final-year project at I. R. S. Technology, co-developed with Mahdi Ghozzi and reworked since.
 It scores indicators from source corroboration and time decay, shows each factor of the score,
 suggests ATT&CK techniques from report text with SciBERT (integrated and evaluated, not trained by us),
 and exports STIX 2.1, TAXII, Sigma and YARA.
-**[Live demo](https://amalkaraoud.github.io/CTI-Platform-/)** ·
-[How the score works](https://github.com/Amalkaraoud/CTI-Platform-#readme) ·
-[SciBERT: measures and limits](https://github.com/Amalkaraoud/CTI-Platform-/blob/main/docs/scibert.md)
+**[Live demo](https://amalkaraoud.github.io/onyx-cti/)** ·
+[How the score works](https://github.com/Amalkaraoud/onyx-cti#readme) ·
+[SciBERT: measures and limits](https://github.com/Amalkaraoud/onyx-cti/blob/main/docs/scibert.md)
 
 ### [RuleGate](https://github.com/Amalkaraoud/Rulegate): does this rule change stop detecting an attack?
 
