@@ -1,6 +1,5 @@
 # Amal Karaoud
 
-**Cybersecurity: security operations, threat intelligence and detection engineering.**
 Master's student in systems, networks and cloud computing at the Faculty of Sciences of Sfax, Tunisia.
 Bachelor's degree in computer systems engineering (networks and systems), with highest honours.
 
