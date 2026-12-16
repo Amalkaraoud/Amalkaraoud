@@ -15,6 +15,7 @@ Final-year project at I. R. S. Technology, co-developed with Mahdi Ghozzi and re
 It scores indicators from source corroboration and time decay, shows each factor of the score,
 suggests ATT&CK techniques from report text with SciBERT (integrated and evaluated, not trained by us),
 and exports STIX 2.1, TAXII, Sigma and YARA.
+**[Live demo](https://amalkaraoud.github.io/CTI-Platform-/)** ·
 [How the score works](https://github.com/Amalkaraoud/CTI-Platform-#readme) ·
 [SciBERT: measures and limits](https://github.com/Amalkaraoud/CTI-Platform-/blob/main/docs/scibert.md)
 
@@ -46,6 +47,6 @@ Also used in coursework and labs: Linux, TCP/IP, Active Directory, pfSense, Wire
 
 - **Embedded security, in simulation (ESP32):** [CAIRN](https://github.com/Amalkaraoud/Cairn-repo), tamper-evident sensor logs ·
   [TACET](https://github.com/Amalkaraoud/tacet), duress-aware authorization ·
-  [SentinelRack](https://github.com/Amalkaraoud/SentinelRack), server-rack monitoring.
+  [SentinelRack](https://github.com/Amalkaraoud/SentinelRack), telecom equipment-room monitoring.
 - **Coursework:** [Microservices architecture](https://github.com/Amalkaraoud/Architecture-Microservices), seven labs from
   dependency injection to service discovery, gRPC and MCP.
