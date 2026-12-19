@@ -1,7 +1,14 @@
 <img src="network.gif" width="100%" alt="Amal Karaoud | Sfax, Tunisia | Networking and Cybersecurity. Two packets follow a route across a network.">
 
+<h1 align="center">Amal Karaoud</h1>
+
+<p align="center"><strong>Networking &amp; Cybersecurity · Sfax, Tunisia</strong></p>
+
+I'm a master's student in systems, networks and cloud computing. I study how traffic moves through networks and how to tell when a security control is working. I build tools to test detection rules with <a href="https://github.com/Amalkaraoud/Rulegate">RuleGate</a> and co-developed <a href="https://github.com/Amalkaraoud/onyx-cti">ONYX CTI</a> to help analysts assess threat intelligence.
+
 <p align="center">
   <a href="https://www.linkedin.com/in/amal-karaoud/"><img src="linkedin.svg" alt="LINKEDIN" width="107"></a>
+  <a href="https://www.facebook.com/amal.karaoud">Facebook</a>
   <a href="mailto:amalkaraoud.ak@gmail.com"><img src="email.svg" alt="EMAIL" width="87"></a>
 </p>
 
