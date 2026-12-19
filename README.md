@@ -8,7 +8,6 @@ I'm a master's student in systems, networks and cloud computing. I study how tra
 
 <p align="center">
   <a href="https://www.linkedin.com/in/amal-karaoud/"><img src="linkedin.svg" alt="LINKEDIN" width="107"></a>
-  <a href="https://www.facebook.com/amal.karaoud">Facebook</a>
   <a href="mailto:amalkaraoud.ak@gmail.com"><img src="email.svg" alt="EMAIL" width="87"></a>
 </p>
 
