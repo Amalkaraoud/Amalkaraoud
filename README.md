@@ -4,7 +4,7 @@
 
 <p align="center"><strong>Networking &amp; Cybersecurity · Sfax, Tunisia</strong></p>
 
-I'm a master's student in systems, networks and cloud computing. I study how traffic moves through networks and how to tell when a security control is working. I build tools to test detection rules with <a href="https://github.com/Amalkaraoud/Rulegate">RuleGate</a> and co-developed <a href="https://github.com/Amalkaraoud/onyx-cti">ONYX CTI</a> to help analysts assess threat intelligence.
+I'm a master's student in systems, networks and cloud computing. I study how traffic moves through networks and how to tell when a security control is working. 
 
 <p align="center">
   <a href="https://www.linkedin.com/in/amal-karaoud/"><img src="linkedin.svg" alt="LINKEDIN" width="107"></a>
