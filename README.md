@@ -1,54 +1,58 @@
-# Amal Karaoud
+<img src="network.gif" width="100%" alt="Amal Karaoud | Sfax, Tunisia | Networking and Cybersecurity. Two packets follow a route across a network.">
 
-<img src="assets/logo-fss.png" alt="Logo de la Faculté des Sciences de Sfax" width="88" align="right">
+<p align="center">
+  <a href="https://www.linkedin.com/in/amal-karaoud/"><img src="linkedin.svg" alt="LINKEDIN" width="107"></a>
+  <a href="mailto:amalkaraoud.ak@gmail.com"><img src="email.svg" alt="EMAIL" width="87"></a>
+</p>
 
-Master's student in systems, networks and cloud computing at the Faculty of Sciences of Sfax, Tunisia.
-Bachelor's degree in computer systems engineering (networks and systems), with highest honours.
+<table>
+<tr>
+<td width="59%" valign="middle">
+<h3><em>Where should a packet stop?</em></h3>
+<p><em>Same laptop. Same server. On staff Wi-Fi, the connection opens. On guest Wi-Fi, silence. I love the moment a simple change of network turns into a question about trust.</em></p>
+<p><em>I follow the packets in Wireshark, check the routes, and read the firewall logs. What fascinates me is finding the exact point where a decision about who gets access becomes a rule that stops a packet.</em></p>
+</td>
+<td width="41%" align="center" valign="middle"><img src="sfax.png" width="320" alt="An ink portrait with the Tunisian flag, the medina of Sfax and a scarf flowing into circuit traces."></td>
+</tr>
+</table>
 
-I am looking for SOC analyst, CTI analyst and detection engineering opportunities, and building
-toward network, system and cloud security engineering.
+<h3>Technical Focus</h3>
 
-## Featured work
+<p><strong>Networking</strong><br>
+<img src="networking.svg" alt="TCP/IP, VLAN, ROUTING, SWITCHING, DNS, DHCP" width="590"></p>
 
-### [ONYX CTI](https://github.com/Amalkaraoud/onyx-cti): why should an analyst trust this indicator?
+<p><strong>Network Security</strong><br>
+<img src="network-security.svg" alt="WIRESHARK, PFSENSE, OPENVPN, NMAP, NESSUS" width="551"></p>
 
-Final-year project at I. R. S. Technology, co-developed with Mahdi Ghozzi and reworked since.
-It scores indicators from source corroboration and time decay, shows each factor of the score,
-suggests ATT&CK techniques from report text with SciBERT (integrated and evaluated, not trained by us),
-and exports STIX 2.1, TAXII, Sigma and YARA.
-**[Live demo](https://amalkaraoud.github.io/onyx-cti/)** ·
-[How the score works](https://github.com/Amalkaraoud/onyx-cti#readme) ·
-[SciBERT: measures and limits](https://github.com/Amalkaraoud/onyx-cti/blob/main/docs/scibert.md)
+<p><strong>Systems &amp; Identity</strong><br>
+<img src="systems.svg" alt="KALI LINUX, DEBIAN, WINDOWS SERVER, ACTIVE DIRECTORY" width="565"></p>
 
-### [RuleGate](https://github.com/Amalkaraoud/Rulegate): does this rule change stop detecting an attack?
+<p><strong>Cyber Threat Intelligence</strong><br>
+<img src="cti.svg" alt="OSINT, STIX 2.1, TAXII, YARA, SIGMA" width="466"></p>
 
-A personal research prototype: a pull-request gate for Sigma rules. It replays pinned attack
-recordings and benign events against the old and new rule, and answers PASS, FAIL, ERROR or
-INCONCLUSIVE. Current scope: LSASS process access in Windows Sysmon (T1003.001), public data only.
-[Architecture](https://github.com/Amalkaraoud/Rulegate/blob/main/docs/ARCHITECTURE.md)
+<details>
+<summary><strong>Lab tools &amp; techniques</strong></summary>
 
-### [Snowflake credential-theft lab](https://github.com/Amalkaraoud/snowflake-securite-reseaux): detecting and preventing the 2024 campaign
+- **Networks and identity** — Traffic analysis with Wireshark, network discovery with Nmap, vulnerability assessment with Nessus, pfSense firewalls, OpenVPN with X.509 certificates, virtualization, Active Directory, Group Policy (GPO) and KeePass.
+- **Linux and detection** — Debian SSH honeypot simulation, Kali Linux, controlled authentication tests with Hydra and SSH log analysis with Bash.
+- **RF and wireless** — Software-defined radio with HackRF One, GNU Radio and Universal Radio Hacker (URH). Controlled lab tests with Bluetooth Low Energy (BLE), replay, spoofing and jamming.
+- **Threat intelligence** — OSINT collection and enrichment, YARA and Sigma rule automation, STIX 2.1 and TAXII exchange, SciBERT integration for semantic analysis, named entity recognition and report embeddings.
 
-Network security course project with Mahdi Ghozzi. Detection logic over login and query logs,
-access controls (MFA, network policy) and an [interactive replay](https://amalkaraoud.github.io/snowflake-securite-reseaux/).
-All data is synthetic: it does not measure detection on a real account. (Report in French.)
+</details>
 
-## Skills, with where to check them
+<details>
+<summary><strong>Automation, data &amp; governance</strong></summary>
 
-| Area | Tools and methods | Evidence |
-|---|---|---|
-| Detection | Sigma, pySigma, YARA rule generation, ATT&CK mapping | RuleGate, ONYX |
-| Threat intelligence | OSINT pipelines, indicator scoring, STIX 2.1, TAXII | ONYX |
-| Engineering | Python, FastAPI, SQL, Docker, GitHub Actions | ONYX, RuleGate |
-| Services and containers | Docker Compose with non-root API, Spring Cloud, gRPC | ONYX, Microservices labs |
-| Cloud data security | Log analysis, MFA and network policies (lab) | Snowflake lab |
+- **Automation** — Python, Bash, REST APIs, Git, Scrapy, Playwright and ETL pipelines.
+- **Containers and data** — Docker, PostgreSQL, Neo4j and Qdrant.
+- **Foundations** — ISO/IEC 27001, Agile and Scrum, distributed ledger technology (DLT), Hedera, tokenization and smart contracts.
 
-Also used in coursework and labs: Linux, TCP/IP, Active Directory, pfSense, Wireshark, Bash.
+</details>
 
-## Other work
+<details>
+<summary><strong>Collaboration &amp; languages</strong></summary>
 
-- **Embedded security, in simulation (ESP32):** [CAIRN](https://github.com/Amalkaraoud/Cairn-repo), tamper-evident sensor logs ·
-  [TACET](https://github.com/Amalkaraoud/tacet), duress-aware authorization ·
-  [SentinelRack](https://github.com/Amalkaraoud/SentinelRack), telecom equipment-room monitoring.
-- **Coursework:** [Microservices architecture](https://github.com/Amalkaraoud/Architecture-Microservices), seven labs from
-  dependency injection to service discovery, gRPC and MCP.
+- **Working with others** — Team coordination, project management, event planning, technical communication and collaboration across cultures.
+- **Languages** — Arabic (native), French (C1, TCF 520/699) and English (C2, EF SET 74/100).
+
+</details>
